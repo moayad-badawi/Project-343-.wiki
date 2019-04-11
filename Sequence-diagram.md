@@ -1,0 +1,1 @@
+With basic understand, we go further and design our sequence diagram
