@@ -1,0 +1,1 @@
+* First, we simulate that there is a customer give us the requirement of what his system should contain.
