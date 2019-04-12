@@ -6,4 +6,4 @@ Our goal is to create a desktop application written in Java for front end and SQ
 
 Team: Moogle
 
-Team member: moayad-badawi, yurikong, PingCW
+Team member: moayad-badawi, yurikong, tbntechno, PingCW
