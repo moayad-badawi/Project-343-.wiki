@@ -1,1 +1,0 @@
-https://github.com/moayad-badawi/Project-343-/raw/master/Picture/Class%20Diagram%20Attributes_.pdf
