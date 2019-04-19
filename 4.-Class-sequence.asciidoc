@@ -1,3 +1,5 @@
 * With further understanding, we design our class sequence for good code management
 
-[Intro.pdf](https://github.com/moayad-badawi/Project-343-/raw/master/Picture/Class%20Diagram%20Attributes_.pdf).
+
+![Class Diagram Attributes_ (2)-1](https://user-images.githubusercontent.com/42850168/56400797-99bce800-620a-11e9-835c-ffac9a307872.png)
+![Class Diagram Attributes_ (2)-2](https://user-images.githubusercontent.com/42850168/56400798-99bce800-620a-11e9-8d8e-6e2448d350fc.png)
